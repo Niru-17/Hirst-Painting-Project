@@ -1,0 +1,32 @@
+import turtle as Turtle 
+import random
+import colorgram
+
+Turtle.colormode(255)
+neon = Turtle.Turtle()
+colors = [(202, 164, 109), (238, 240, 245), (150, 75, 49), (223, 201,135), (52, 93,124), (54, 108, 80), (222, 217, 219), (55, 97, 150)]
+
+neon.speed("fastest")
+neon.hideturtle()       
+neon.penup()
+neon.setheading(225)
+neon.forward(300)
+neon.setheading(0)
+neon.pendown()
+num_of_dots = 101
+
+for dot_count in range(1, num_of_dots):
+    neon.dot(20, random.choice(colors))
+    neon.penup()
+    neon.forward(50)
+    if dot_count % 10 ==0:
+        neon.penup()
+        neon.left(90)
+        neon.forward(50)
+        neon.left(90)
+        neon.forward(500)
+        neon.setheading(0)
+        neon.pendown()
+
+screen = Turtle.Screen()
+screen.exitonclick()
